@@ -251,4 +251,4 @@ Most importantly, the project translates data into practical recommendations tha
 
 **Tools:** SQL Server | Python | Pandas | VADER | Power BI | DAX
 
-**Project:** ShopConvenienz Online Retail Business Analysis
+
